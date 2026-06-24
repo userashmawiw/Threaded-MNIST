@@ -1,0 +1,6 @@
+{
+  "name": "Threaded MNIST Simulator",
+  "description": "Interactive visual simulator for a threaded neural network pipeline executing MNIST digit classification, demonstrating OS semaphore coordination and multi-threaded layer synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
